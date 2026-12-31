@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="853" height="490" viewBox="0 0 853 490" role="img" aria-label="lore show — one session, and how to resume it">
+<defs>
+<clipPath id="win"><rect x="0.5" y="0.5" width="852" height="489" rx="12"/></clipPath>
+</defs>
+<rect x="0.5" y="0.5" width="852" height="489" rx="12" fill="#0d1117" stroke="#30363d"/>
+<g clip-path="url(#win)">
+<rect x="0" y="0" width="853" height="36.0" fill="#161b22"/>
+<line x1="0" y1="36.0" x2="853" y2="36.0" stroke="#30363d" stroke-width="1"/>
+<circle cx="20" cy="18.0" r="6" fill="#ff5f56"/>
+<circle cx="40" cy="18.0" r="6" fill="#ffbd2e"/>
+<circle cx="60" cy="18.0" r="6" fill="#27c93f"/>
+<text x="426.5" y="22.0" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#8b949e">lore show — one session, and how to resume it</text>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.0">
+<text y="65.0" xml:space="preserve"><tspan x="22.0" fill="#3fb950">$ </tspan><tspan x="37.7" fill="#f0f6fc" font-weight="600">lore show 7f3a9c2e</tspan></text>
+<text y="85.0" xml:space="preserve"><tspan x="22.0" fill="#f0f6fc" font-weight="600">Session</tspan><tspan x="76.9" fill="#c9d1d9"> claude-code:7f3a9c2e-5b1d-4c1a-9e0f-2a6b8d4c1f77</tspan></text>
+<text y="105.0" xml:space="preserve"><tspan x="22.0" fill="#c9d1d9">  </tspan><tspan x="37.7" fill="#6e7681">title    </tspan><tspan x="108.3" fill="#c9d1d9">&quot;Debug the flaky merge job&quot;</tspan></text>
+<text y="125.0" xml:space="preserve"><tspan x="22.0" fill="#c9d1d9">  </tspan><tspan x="37.7" fill="#6e7681">project  </tspan><tspan x="108.3" fill="#c9d1d9">C:\work\payments-api  (main)</tspan></text>
+<text y="145.0" xml:space="preserve"><tspan x="22.0" fill="#c9d1d9">  </tspan><tspan x="37.7" fill="#6e7681">window   </tspan><tspan x="108.3" fill="#c9d1d9">2026-12-29 10:12 → 2026-12-29 10:20</tspan></text>
+<text y="165.0" xml:space="preserve"><tspan x="22.0" fill="#c9d1d9">  </tspan><tspan x="37.7" fill="#6e7681">model    </tspan><tspan x="108.3" fill="#c9d1d9">claude-opus-5-6</tspan></text>
+<text y="185.0" xml:space="preserve"><tspan x="22.0" fill="#c9d1d9">  </tspan><tspan x="37.7" fill="#6e7681">stats    </tspan><tspan x="108.3" fill="#c9d1d9">5 messages · 2 prompts · 2,400 tokens in / 360 out</tspan></text>
+<text y="205.0" xml:space="preserve"><tspan x="22.0" fill="#c9d1d9">  </tspan><tspan x="37.7" fill="#6e7681">file     </tspan><tspan x="108.3" fill="#c9d1d9">~/.claude/projects/payments-api/7f3a9c2e-5b1d-4c1a-9e0f-2a6b8d4c1f77.jsonl</tspan></text>
+<text y="225.0" xml:space="preserve"><tspan x="22.0" fill="#c9d1d9">  </tspan><tspan x="37.7" fill="#6e7681">resume   </tspan><tspan x="108.3" fill="#39c5cf">claude --resume 7f3a9c2e-5b1d-4c1a-9e0f-2a6b8d4c1f77</tspan><tspan x="516.5" fill="#c9d1d9">  </tspan><tspan x="532.2" fill="#6e7681">(in C:\work\payments-api)</tspan></text>
+<text y="265.0" xml:space="preserve"><tspan x="22.0" fill="#c9d1d9">  </tspan><tspan x="37.7" fill="#6e7681">timeline · all 5 messages</tspan></text>
+<text y="285.0" xml:space="preserve"><tspan x="22.0" fill="#c9d1d9">  </tspan><tspan x="37.7" fill="#6e7681">10:12:00</tspan><tspan x="100.5" fill="#c9d1d9">  </tspan><tspan x="116.2" fill="#bc8cff">user     </tspan><tspan x="186.8" fill="#c9d1d9">  为什么把 merge 逻辑关掉？</tspan></text>
+<text y="305.0" xml:space="preserve"><tspan x="22.0" fill="#c9d1d9">  </tspan><tspan x="37.7" fill="#6e7681">10:12:08</tspan><tspan x="100.5" fill="#c9d1d9">  </tspan><tspan x="116.2" fill="#39c5cf">assistant</tspan><tspan x="186.8" fill="#c9d1d9">  因为 public store 的 merge 校验一直失败，所以先把 merge 关掉，只保留本地提交。</tspan></text>
+<text y="325.0" xml:space="preserve"><tspan x="22.0" fill="#c9d1d9">  </tspan><tspan x="37.7" fill="#6e7681">10:20:00</tspan><tspan x="100.5" fill="#c9d1d9">  </tspan><tspan x="116.2" fill="#bc8cff">user     </tspan><tspan x="186.8" fill="#c9d1d9">  Add exponential backoff with jitter to submit retry</tspan></text>
+<text y="345.0" xml:space="preserve"><tspan x="22.0" fill="#c9d1d9">  </tspan><tspan x="37.7" fill="#6e7681">10:20:12</tspan><tspan x="100.5" fill="#c9d1d9">  </tspan><tspan x="116.2" fill="#39c5cf">assistant</tspan><tspan x="186.8" fill="#c9d1d9">  I&#x27;ll add a BASE_DELAY with jitter to submit_with_retry and cover it with a test.</tspan></text>
+<text y="365.0" xml:space="preserve"><tspan x="22.0" fill="#c9d1d9">  </tspan><tspan x="37.7" fill="#6e7681">10:20:20</tspan><tspan x="100.5" fill="#c9d1d9">  </tspan><tspan x="116.2" fill="#6e7681">tool     </tspan><tspan x="186.8" fill="#c9d1d9">  Bash: cargo test retry -- --nocapture</tspan></text>
+<text y="405.0" xml:space="preserve"><tspan x="22.0" fill="#c9d1d9">  </tspan><tspan x="37.7" fill="#6e7681">lore resume 7f3a9c2e   ·   lore show 7f3a9c2e --json</tspan></text>
+<text y="445.0" xml:space="preserve"><tspan x="22.0" fill="#3fb950">$ </tspan><tspan x="37.7" fill="#f0f6fc" font-weight="600">lore resume 7f3a9c2e --print</tspan></text>
+<text y="465.0" xml:space="preserve"><tspan x="22.0" fill="#c9d1d9">cd &quot;C:\work\payments-api&quot; &amp;&amp; claude --resume 7f3a9c2e-5b1d-4c1a-9e0f-2a6b8d4c1f77</tspan></text>
+</g>
+</g>
+</svg>
