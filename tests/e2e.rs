@@ -322,13 +322,8 @@ fn install_fake_agent(dir: &std::path::Path, name: &str) {
     use std::os::unix::fs::PermissionsExt;
     std::fs::create_dir_all(dir).unwrap();
     let p = dir.join(name);
-    std::fs::write(
-        &p,
-        format!(
-            "#!/bin/sh\nprintf 'CWD=%s\\nARGS=%s\\n' \"$PWD\" \"$*\" > \"$FAKE_OUT\"\nexit 0\n"
-        ),
-    )
-    .unwrap();
+    let body = "#!/bin/sh\nprintf 'CWD=%s\\nARGS=%s\\n' \"$PWD\" \"$*\" > \"$FAKE_OUT\"\nexit 0\n";
+    std::fs::write(&p, body).unwrap();
     std::fs::set_permissions(&p, std::fs::Permissions::from_mode(0o755)).unwrap();
 }
 
