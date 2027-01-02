@@ -51,6 +51,8 @@ Session view and resume command:
 
 **Requirements:** Rust 1.74+ to build. Claude Code and/or Codex with existing sessions to search.
 
+Prebuilt binaries for Linux (x86_64), macOS (Apple Silicon and Intel) and Windows (x86_64) are attached to [Releases](https://github.com/EAnge1o/lore/releases) — unpack the archive for your platform and put `lore` on your `PATH`. Or build from source:
+
 ```bash
 git clone https://github.com/EAnge1o/lore
 cd lore && cargo install --path .

@@ -50,6 +50,8 @@ Codex 把 rollout 存在 `~/.codex/sessions/**/rollout-*.jsonl[.zst]`。用得�
 
 **要求：** 构建需要 Rust 1.74+；搜索需要本机已有 Claude Code 和/或 Codex 的会话。
 
+[Releases](https://github.com/EAnge1o/lore/releases) 附有预编译二进制：Linux（x86_64）、macOS（Apple Silicon 与 Intel）、Windows（x86_64）——解压对应压缩包，把 `lore` 放进 `PATH`。也可以从源码构建：
+
 ```bash
 git clone https://github.com/EAnge1o/lore
 cd lore && cargo install --path .
